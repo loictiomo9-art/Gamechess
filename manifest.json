@@ -1,0 +1,14 @@
+{
+  "name": "Échecs",
+  "short_name": "Échecs",
+  "description": "Jeu d'échecs contre une IA de niveau 1200 Elo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b140e",
+  "theme_color": "#16211a",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
